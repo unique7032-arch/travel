@@ -1,0 +1,140 @@
+/* .header{
+    height: 56px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.icon{
+    height: 1.5rem;
+    cursor: pointer;
+
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    margin-right: 10px;
+    flex-wrap: wrap;
+}
+.icon_area{
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+li{
+    padding: 5px;
+    border-radius: 2px;
+    transition: transform 0.5s,background-color 0.5s;
+}
+li:hover{
+    transform: scale(1.1);
+    background-color: aliceblue;
+    border-bottom: 1px solid black;
+    cursor: pointer;
+} */
+
+
+
+/* Header container */
+.header {
+    position: fixed; /* Fixes the header at top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 56px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem 0 0; /* Add padding-left and right */
+    flex-wrap: wrap;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+/* Prevent content from hiding under header */
+body {
+    padding-top: 56px;
+}
+
+/* Logo icon image */
+.icon {
+    height: 1.5rem;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.icon:hover {
+    transform: scale(1.2);
+}
+
+/* Icon text and icon together */
+.icon_area {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #333;
+    padding-left: 10px; /* Optional: inner left spacing for logo */
+}
+
+/* Navigation menu */
+ul {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+/* Each menu item */
+li {
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+li:hover {
+    transform: scale(1.05);
+    background-color: #f0f8ff;
+    border-bottom: 2px solid #000;
+    cursor: pointer;
+}
+
+/* Links inside menu items */
+li a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s;
+}
+
+li a:hover {
+    color: #0077cc;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+        padding: 1rem;
+    }
+
+    ul {
+        flex-direction: column;
+        gap: 0.5rem;
+        width: 100%;
+        padding-top: 0.5rem;
+    }
+
+    li {
+        width: 100%;
+        text-align: left;
+    }
+}

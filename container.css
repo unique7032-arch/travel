@@ -1,0 +1,286 @@
+/* .main_content{
+    background-image: url("main.png");
+    height: 800px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size:cover;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+
+}
+.main_heading{
+    font-family: "Bungee Tint", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.services{
+    display:flex;   
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    width: 100%;
+}
+.s_img{
+    width: 300px;
+    height: 200px;
+    
+    
+}
+.card{
+    max-width: 300px;
+    border: 1px solid black;
+    border-radius: 2%;
+    text-align: center;
+}
+.sevices_heading{
+    text-align: center;
+}
+.about_us{
+    padding-top: 40px;
+    display: flex;
+    background-color: aliceblue;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-top: 40px;
+}
+.side_text{
+    max-width: 500px;
+    text-align: justify;
+
+    
+}
+.side_img{
+    max-width: 400px;
+}
+.side{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.gallery{
+    width: fit-content;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-column: 1/span 2;
+    gap: 5px;
+
+}
+
+.g_img{
+    width: 500px;
+    height: 500px;
+}
+
+.gallery_heading{
+    text-align: center;
+}
+
+.footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-top: 10px;
+    align-items: center;
+    background-color: #808080;
+    height: 30%;
+} */
+
+
+
+
+/* ========== MAIN HERO SECTION ========== */
+.main_content {
+    background-image: url("main.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 800px;
+    width: 100%;
+    text-align: center;
+
+    /* Flex center */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1rem;
+}
+
+/* Main heading styling */
+.main_heading {
+    font-family: "Bungee Tint", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 3rem;
+    color: white;
+    text-shadow: 1px 1px 4px black;
+}
+
+
+/* ========== SERVICES SECTION ========== */
+.services {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    width: 100%;
+    gap: 2rem;
+}
+
+/* Service heading */
+.sevices_heading{
+    text-align: center;
+}
+
+/* Each service card */
+.card {
+    max-width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    text-align: center;
+    padding: 1rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Service image */
+.s_img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Services heading */
+.services_heading {
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 40px;
+}
+
+
+/* ========== ABOUT US SECTION ========== */
+.about_us {
+    padding-top: 40px;
+    display: flex;
+    background-color: aliceblue;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 40px;
+    padding: 2rem;
+    gap: 2rem;
+}
+
+/* Text side of about us */
+.side_text {
+    max-width: 500px;
+    text-align: justify;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Image side */
+.side_img {
+    max-width: 400px;
+    width: 100%;
+}
+
+.side {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+/* ========== GALLERY SECTION ========== */
+.gallery_heading {
+    text-align: center;
+    font-size: 2rem;
+    margin: 40px 0 20px;
+}
+
+.gallery {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 10px;
+    padding: 1rem;
+    justify-items: center;
+}
+
+.g_img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.4s ease;
+}
+
+.g_img:hover {
+    transform: scale(1.03);
+}
+
+
+/* ========== FOOTER SECTION ========== */
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #808080;
+    padding: 1rem;
+    color: white;
+    font-size: 1rem;
+}
+
+/* ========== RESPONSIVE IMPROVEMENTS ========== */
+@media (max-width: 768px) {
+    .main_heading {
+        font-size: 2.2rem;
+    }
+
+    .about_us {
+        flex-direction: column;
+    }
+
+    .side_img {
+        max-width: 100%;
+    }
+
+    .g_img {
+        height: 250px;
+    }
+
+    .card {
+        max-width: 90%;
+    }
+}
+
+/* Navigation menu */
+ul {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+/* Hide menu on small screens */
+@media (max-width: 768px) {
+    ul {
+        display: none;
+    }
+}
+
